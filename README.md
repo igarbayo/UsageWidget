@@ -130,7 +130,15 @@ iOS decides when a widget refreshes. It can take longer than 15 minutes.
 python3 -m unittest discover -s tests
 ```
 
-Checked on Linux and Windows with Python 3.12. On Windows only the reader works; use WSL for the setup. macOS is untested.
+**Tested**
+- On an iPhone 13 with iOS 27.2.1 and a real server: the earlier version this project comes from, with two Claude accounts, the medium widget and a plain background.
+- The full setup, in a clean Linux container with Python 3.12 and a stand-in for the `claude` command.
+- The reader with a real Claude account, on Windows. On Windows only the reader works; use WSL for the setup.
+
+**Not tested yet**
+- This version of the widget on an iPhone. The other sizes, other numbers of accounts, the Lock Screen and the clear background have only been simulated.
+- `configure.py` on a real server.
+- Codex and Copilot with a real account, the Antigravity command over SSH, macOS, and Python versions before 3.12.
 
 ## License
 

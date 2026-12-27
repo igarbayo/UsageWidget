@@ -132,7 +132,15 @@ iOS decide cuándo se actualiza un widget. Puede tardar más de 15 minutos.
 python3 -m unittest discover -s tests
 ```
 
-Comprobado en Linux y Windows con Python 3.12. En Windows solo funciona el lector; para la instalación, usa WSL. En macOS está sin probar.
+**Probado**
+- En un iPhone 13 con iOS 27.2.1 y un servidor real: la versión anterior de la que sale este proyecto, con dos cuentas de Claude, el widget mediano y fondo liso.
+- La instalación completa, en un contenedor Linux limpio con Python 3.12 y una imitación del comando `claude`.
+- El lector con una cuenta real de Claude, en Windows. En Windows solo funciona el lector; para la instalación, usa WSL.
+
+**Todavía sin probar**
+- Esta versión del widget en un iPhone. Los demás tamaños, otros números de cuentas, la pantalla de bloqueo y el fondo transparente solo se han simulado.
+- `configure.py` en un servidor real.
+- Codex y Copilot con una cuenta real, el comando de Antigravity por SSH, macOS y las versiones de Python anteriores a la 3.12.
 
 ## Licencia
 
