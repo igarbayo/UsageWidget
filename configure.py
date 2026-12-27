@@ -41,7 +41,7 @@ def https_url(answer):
 
 def ask_account(number, used, folder):
     name = ask(f"\nAccount {number}. Name shown in the widget", None,
-               lambda a: "That name is already used." if a in used else "Use 20 characters at most." if len(a) > 20 else None)
+               lambda a: "That name is already used." if a in used else "Use 16 characters at most." if len(a) > 16 else None)
     account = {"name": name, "provider": choose("  Provider", usage.PROVIDERS, "claude")}
     if account["provider"] in HOMES:
         account["home"] = ask("  Folder where this account is signed in", HOMES[account["provider"]],
